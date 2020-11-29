@@ -16,3 +16,13 @@ ESP module | MH-Z19B Sensor
 GND        | GND
 PIN 25     | Tx
 PIN 26     | Rx
+
+## **Where to get parts** (I have not any relation nor benefit with these shops)
+
+### Wemos Lolin32 OLED Board (clone):
+
+- Aliexpress searching for [ESP32 ESP-WROOM-32 OLED](https://es.aliexpress.com/item/33010287082.html?spm=a2g0o.productlist.0.0.740167a6NWIN4W).
+
+### MH-Z19B CO2 NDIR Sensor:
+
+- Aliexpress searching for [MH-Z19B](https://es.aliexpress.com/item/4000212024923.html?spm=a2g0o.productlist.0.0.5527330bYB0f9I)
