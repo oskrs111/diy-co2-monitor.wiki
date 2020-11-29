@@ -7,5 +7,7 @@ Basic setup can be performed throug BLE interface:
 Currently there is not dedicated application, but these configurations can be easily performed by using 3rd party app like [BLE Scanner](https://play.google.com/store/apps/details?id=com.macdom.ble.blescanner&hl=en&gl=US). Following examples will use BLE Scanner, but it is 
 possible to use any BLE application able to read and write to BLE CHARACTERISTICS.
 
+# Scan for device
+
 
 
