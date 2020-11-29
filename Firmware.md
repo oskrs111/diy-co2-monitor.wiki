@@ -5,7 +5,7 @@
 - Open folder with Visual Studio Code.
 - Wait to platform.io plugin to load.
 - Click on Build button (platform.io lower toolbar V) and wait until **=== [SUCCESS] ===** banner appears.
-![build gif](./img/platform-io-build.gif)
+![build gif](https://github.com/oskrs111/diy-co2-monitor/blob/main/img/platform-io-build.gif)
 
 - Connect board to computer using a USB cable (in Windows 10, drivers will install automatically).
 - Press and keep pressing tiny **Boot** button located on the rear side of the PCB.
