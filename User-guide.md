@@ -35,9 +35,10 @@ Once SSID and PASSWORD has been set, reset the device by writing anything to cha
 ![characteristics](https://github.com/oskrs111/diy-co2-monitor/blob/main/img/w_ug_5.jpg)
 
 After reboot, if connection has been success, the IP Addres tail will show in the upper right corner of the OLED display:
+![Wifi ON](https://github.com/oskrs111/diy-co2-monitor/blob/main/img/oled_wifi_on.jpg)
 
 In case connection fails **<W.OFF** message will appear instead of IP Address.
-
+![Wifi OFF](https://github.com/oskrs111/diy-co2-monitor/blob/main/img/oled_wifi_off.jpg)
 
 
 
