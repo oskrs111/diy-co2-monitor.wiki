@@ -7,7 +7,7 @@ To [install the extension](https://developer.chrome.com/docs/extensions/mv3/gets
 - Click on **LOAD UNPACKED** toolbar button, and navigate to extension root folder (which contains *manifest.json* file).
 
 Once installed, the extension needs to configure:
-![https://raw.githubusercontent.com/oskrs111/diy-co2-monitor-chrome-extension/main/images/settings-detail.PNG](settings)
+![https://github.com/oskrs111/diy-co2-monitor-chrome-extension/blob/main/images/settings-detail.PNG](settings)
 
 - **Device IP Address:** The local network IP address of diy-co2-monitor device (check how to cofigure [here](https://github.com/oskrs111/diy-co2-monitor/wiki/BLE-Interface#wifi-setup))
 - **Show Tab:** CO2 levels will show in active tab text.
