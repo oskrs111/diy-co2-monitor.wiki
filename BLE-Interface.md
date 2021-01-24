@@ -18,6 +18,7 @@ Click on **CUSTOM SERVICE** with id "7b7e359a-f9b9-4c67-9a21-000000000000"; thre
 - "7b7e359a-f9b9-4c67-9a21-000000000002" => Reads or writes WiFi PASSWORD [R/W].
 - "7b7e359a-f9b9-4c67-9a21-000000000003" => Performs a reset on device [W].
 - "7b7e359a-f9b9-4c67-9a21-000000000004" => Performs a Zero point calibrartion on MH-Z19 [W].
+- "7b7e359a-f9b9-4c67-9a21-000000000005" => Reads or writes the alarm level for Buzzer activation [R/W].
 ![characteristics](https://github.com/oskrs111/diy-co2-monitor/blob/main/img/w_ug_2.jpg)
 
 Each characteristic includes a blue 'R' and 'W' icons to allow to perform value Read and Write to the characteristic. [R/W] ones, as SSID or PASSWORD, allows to set and retrieve the values. [W] ones are just used to invoke a device function by writing any value, so in order to perform a reset on device
